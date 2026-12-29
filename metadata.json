@@ -1,0 +1,6 @@
+{
+  "name": "Cogsworth Workshop",
+  "description": "A 3D Three.js steampunk platformer adventure starring Cogsworth the clockwork robot across three bright workshop levels for desktop, iPhone, and iPad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
